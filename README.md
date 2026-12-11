@@ -17,6 +17,8 @@ Quelques textures volées de YW1 for Nintendo Switch : Calimélo (la majorité 
 
 Créateur du Enma Patcher : hxgohxrr
 
+Tests en jeu : Clem's
+
 Structure du projet basée sur celle de Chip_LG08 afin de s'assurer d'être compatible avec Enma Patcher (tout son travail sera remplacé au fil du temps).
 
 Font corrigée : hxgohxrr et Chip_LG08
