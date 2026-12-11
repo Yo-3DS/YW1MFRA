@@ -5,15 +5,15 @@
 </div>
 
 
-● **__Progression de la traduction__**:
-Vide.
+● **__Statut de la traduction__** :
 
+En cours...
 
-● **__Crédits:__**
+● **__Crédits :__**
 
-Le gars qui fait ce projet : Yo-3DS (Discord : yo_2ds)
+Le type qui fait ce projet : [Yo-3DS](https://yo-3ds.github.io/)
 
-Quelques textures volées de YW1 for Nintendo Switch : Calimélo
+Quelques textures volées de YW1 for Nintendo Switch : Calimélo (la majorité est remplacée au fil du temps)
 
 Créateur du Enma Patcher : hxgohxrr
 
