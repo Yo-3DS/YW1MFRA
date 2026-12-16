@@ -29,4 +29,5 @@ Font corrigée : [hxgohxrr](https://github.com/hxgohxrr) et [Chip_LG08](https:/
 2. Démarrer l'application et se trouver un fichier DRMB afin de réaliser le contournement DRM
 3. Mettre ce dépôt (Yo-3DS/YW1MFRA) au lieu de celui du patch espagnol dans les paramètres puis retirer ce dernier
 4. Démarrer le processus et suivre les instructions
+
 Pour mettre à jour la traduction, vous devrez désinstaller la version patchée, réinstaller le jeu original puis reprendre à l'étape 1, alors soyez sûr.e de vous en faisant cela.
