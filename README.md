@@ -7,7 +7,7 @@
 
 ● **__Statut de la traduction__** :
 
-En cours...
+En cours... (disponible mais incomplète)
 
 ● **__Crédits :__**
 
@@ -24,8 +24,9 @@ Structure du projet basée sur celle de [Chip_LG08](https://github.com/ChipLG08)
 Font corrigée : [hxgohxrr](https://github.com/hxgohxrr) et [Chip_LG08](https://github.com/ChipLG08)
 
 **__Installation normale :__**
-*Vous devez posséder YW1 Smartphone, [obtenu légalement sur le PlayStore](https://play.google.com/store/apps/details?id=jp.co.level5.yws1&hl=fr)*
+*Vous devez avoir installé la dernière version de YW1 Smartphone, [obtenue légalement sur le PlayStore](https://play.google.com/store/apps/details?id=jp.co.level5.yws1&hl=fr)*
 1. Installer la dernière version d'EnmaPatcher sur votre appareil ([disponible ici](https://github.com/hxgohxrr/Enma-Patcher/releases))
 2. Démarrer l'application et se trouver un fichier DRMB afin de réaliser le contournement DRM
-3. Mettre ce dépôt (Yo-3DS/YW1MFRA) au lieu de celui du patch espagnol dans les paramètres
-4. Démarrer le processus
+3. Mettre ce dépôt (Yo-3DS/YW1MFRA) au lieu de celui du patch espagnol dans les paramètres puis retirer ce dernier
+4. Démarrer le processus et suivre les instructions
+Pour mettre à jour la traduction, vous devrez désinstaller la version patchée, réinstaller le jeu original puis reprendre à l'étape 1, alors soyez sûr.e de vous en faisant cela.
